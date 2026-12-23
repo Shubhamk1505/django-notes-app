@@ -16,10 +16,10 @@ docker compose up -d --build
 ```
 
 ## Screenshots
-![EC2 instance](screenshots/1-ec2.png)
-![Running containers](screenshots/2-containers.png)
-![API response](screenshots/3-api.png)
-![Notes app](screenshots/4-app.png)
+![EC2 instance](Screenshots/1-ec2.png)
+![Running containers](Screenshots/2-containers.png)
+![API response](Screenshots/3-api.png)
+![Notes app](Screenshots/4-app.png)
 
 ## Credit
 Original app by [LondheShubham153](https://github.com/LondheShubham153/django-notes-app). My work here is the AWS deployment.
