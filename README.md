@@ -1,30 +1,25 @@
-# Simple Notes App for TWS Community
-This is a simple notes app built with React and Django.
+# Django Notes App: Deployed on AWS EC2 with Docker
 
-## Requirements
-1. Python 3.9
-2. Node.js
-3. React
+I deployed a three-container app (React/Django, MySQL and Nginx) on AWS EC2 using Docker Compose.
 
-## Installation
-1. Clone the repository
-```
-git clone https://github.com/LondheShubham153/django-notes-app.git
-```
+**Architecture:** Browser → Nginx (port 80) → Django/Gunicorn (port 8000) → MySQL
 
-2. Build the app
-```
-docker build -t notes-app .
+## What I did
+- Launched an Ubuntu EC2 instance and set its security group rules
+- Installed Docker and Docker Compose
+- Ran Nginx, Django and MySQL as containers with Docker Compose
+- Pinned the Python and MySQL image versions for repeatable builds
+
+## Run it
+```bash
+docker compose up -d --build
 ```
 
-3. Run the app
-```
-docker run -d -p 8000:8000 notes-app:latest
-```
+## Screenshots
+![EC2 instance](screenshots/1-ec2.png)
+![Running containers](screenshots/2-containers.png)
+![API response](screenshots/3-api.png)
+![Notes app](screenshots/4-app.png)
 
-## Nginx
-
-Install Nginx reverse proxy to make this application available
-
-`sudo apt-get update`
-`sudo apt install nginx`
+## Credit
+Original app by [LondheShubham153](https://github.com/LondheShubham153/django-notes-app). My work here is the AWS deployment.
